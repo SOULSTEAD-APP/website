@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soul-stead-app.com/sitemap.xml
